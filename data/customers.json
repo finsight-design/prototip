@@ -1,0 +1,53 @@
+[
+	{
+		"id": "cus-482913",
+		"fullName": "Mehmet Kaya",
+		"tckn": "12345678901",
+		"customerNo": "482913",
+		"branch": "Maslak Ticari",
+		"monthlyNetIncome": 145000,
+		"extraIncome": 28000,
+		"rent": 32000,
+		"sector": "E-ticaret",
+		"companyAge": "4 yıl",
+		"autoPaymentInstructions": 6,
+		"averageBalance": 87500,
+		"cashFlowTrend": "yukselen",
+		"creditCardOnTimeRatio": 92,
+		"createdAt": "2025-05-24T11:12:00.000Z"
+	},
+	{
+		"id": "cus-371204",
+		"fullName": "Ayşe Demir",
+		"tckn": "98765432101",
+		"customerNo": "371204",
+		"branch": "Kadıköy Bireysel",
+		"monthlyNetIncome": 68000,
+		"extraIncome": 12000,
+		"rent": 18000,
+		"sector": "Eğitim",
+		"companyAge": "9 yıl",
+		"autoPaymentInstructions": 4,
+		"averageBalance": 41000,
+		"cashFlowTrend": "duraganstil",
+		"creditCardOnTimeRatio": 88,
+		"createdAt": "2025-05-21T09:02:00.000Z"
+	},
+	{
+		"id": "cus-558821",
+		"fullName": "Hasan Yıldırım",
+		"tckn": "65432198765",
+		"customerNo": "558821",
+		"branch": "Levent Kurumsal",
+		"monthlyNetIncome": 220000,
+		"extraIncome": 45000,
+		"rent": 0,
+		"sector": "Lojistik",
+		"companyAge": "12 yıl",
+		"autoPaymentInstructions": 11,
+		"averageBalance": 312000,
+		"cashFlowTrend": "yukselen",
+		"creditCardOnTimeRatio": 97,
+		"createdAt": "2025-05-19T14:48:00.000Z"
+	}
+]

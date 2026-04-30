@@ -1,0 +1,71 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+	:root {
+		--background: 220 30% 98%;
+		--foreground: 222 50% 12%;
+		--card: 0 0% 100%;
+		--card-foreground: 222 50% 12%;
+		--popover: 0 0% 100%;
+		--popover-foreground: 222 50% 12%;
+		--primary: 222 60% 21%;
+		--primary-foreground: 0 0% 100%;
+		--secondary: 220 20% 96%;
+		--secondary-foreground: 222 50% 12%;
+		--muted: 220 20% 96%;
+		--muted-foreground: 220 12% 45%;
+		--accent: 22 90% 53%;
+		--accent-foreground: 0 0% 100%;
+		--destructive: 0 84% 60%;
+		--destructive-foreground: 0 0% 100%;
+		--border: 220 18% 90%;
+		--input: 220 18% 90%;
+		--ring: 22 90% 53%;
+		--radius: 0.875rem;
+	}
+
+	* {
+		@apply border-border;
+	}
+	html,
+	body {
+		@apply bg-background text-foreground antialiased;
+		font-feature-settings: "cv11", "ss01";
+	}
+}
+
+/* Custom utilities */
+@layer utilities {
+	.scrollbar-thin::-webkit-scrollbar {
+		width: 6px;
+		height: 6px;
+	}
+	.scrollbar-thin::-webkit-scrollbar-thumb {
+		background: rgba(20, 42, 85, 0.18);
+		border-radius: 999px;
+	}
+	.scrollbar-thin::-webkit-scrollbar-track {
+		background: transparent;
+	}
+
+	.grid-bg {
+		background-image:
+			linear-gradient(to right, rgba(20, 42, 85, 0.04) 1px, transparent 1px),
+			linear-gradient(to bottom, rgba(20, 42, 85, 0.04) 1px, transparent 1px);
+		background-size: 36px 36px;
+	}
+
+	.text-gradient-brand {
+		background: linear-gradient(90deg, #f26b1a 0%, #ff8a3d 100%);
+		-webkit-background-clip: text;
+		background-clip: text;
+		color: transparent;
+	}
+}
+
+/* Mac-window outer frame used to wrap the whole app */
+.window-frame {
+	@apply bg-white rounded-2xl shadow-card-lg border border-slate-200/60 overflow-hidden;
+}
