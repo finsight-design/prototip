@@ -1,0 +1,49 @@
+[
+	{
+		"id": "ar-001",
+		"customerId": "cus-482913",
+		"customerName": "Mehmet Kaya",
+		"date": "2025-05-24T14:32:00.000Z",
+		"score": 84,
+		"classification": "Güçlü / Kontrollü Onaya Uygun",
+		"payment": { "onTimeRatio": 92, "trend": "Son 6 ay ortalaması" },
+		"cashflow": { "stability": 88, "trend": "İstikrarlı" },
+		"declaration": { "score": 81, "trend": "Yüksek" },
+		"riskSignal": { "level": "Düşük-Orta", "sub": "İzleme Gerekli" },
+		"charts": {
+			"incomeExpense": { "income": 86250, "expense": 73250, "balancePct": 18 },
+			"paymentDiscipline": [
+				{ "month": "Ara '24", "ratio": 89 },
+				{ "month": "Oca '25", "ratio": 90 },
+				{ "month": "Şub '25", "ratio": 94 },
+				{ "month": "Mar '25", "ratio": 91 },
+				{ "month": "Nis '25", "ratio": 93 },
+				{ "month": "May '25", "ratio": 95 }
+			],
+			"cashflow": [
+				{ "month": "Ara '24", "value": 62000 },
+				{ "month": "Oca '25", "value": 68000 },
+				{ "month": "Şub '25", "value": 81000 },
+				{ "month": "Mar '25", "value": 76000 },
+				{ "month": "Nis '25", "value": 98000 },
+				{ "month": "May '25", "value": 70000 }
+			],
+			"radar": [
+				{ "axis": "Gelir Düzeni", "value": 85 },
+				{ "axis": "Ödeme Alışkanlığı", "value": 92 },
+				{ "axis": "Nakit Rezervi", "value": 78 },
+				{ "axis": "Davranış Tutarlılığı", "value": 84 },
+				{ "axis": "Beyan Uyum Skoru", "value": 81 }
+			]
+		},
+		"recommendation": {
+			"title": "Öneri: Kontrollü onay verilebilir",
+			"text": "Analiz sonuçlarına göre, müşterinin finansal davranış profili kontrollü tanımlamasıyla kredilendirmeye uygundur.",
+			"bullets": [
+				"Güçlü ödeme disiplini ve yüksek düzenli ödeme oranı.",
+				"Pozitif nakit akışı ve istikrarlı gelir-gider dengesi.",
+				"Beyan uyum skoru yüksek, risk sinyalleri düşük seviyede."
+			]
+		}
+	}
+]

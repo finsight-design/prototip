@@ -1,0 +1,89 @@
+[
+	{
+		"id": "rep-001",
+		"customerId": "cus-482913",
+		"customerName": "Mehmet Kaya",
+		"date": "2025-05-24T14:32:00.000Z",
+		"score": 84,
+		"recommendation": "Kontrollü onay önerilir",
+		"summary": "Mehmet Kaya'ya ait davranışsal finansal analiz sonucunda 84/100 skor elde edilmiştir. Ödeme disiplini, nakit akışı istikrarı ve beyan uyumu yüksek seviyede olup, risk sinyalleri düşük-orta bandındadır. Müşteri için kontrollü onay önerilmektedir.",
+		"sections": [
+			{
+				"id": "exec-summary",
+				"title": "Yönetici Özeti",
+				"paragraphs": [
+					"Mehmet Kaya'nın 12 aylık banka hareketleri, 24 aylık ödeme geçmişi ve 6 aktif otomatik ödeme talimatı temel alınarak gerçekleştirilen davranışsal finansal analiz, kredilendirmeye uygun bir profil ortaya koymaktadır.",
+					"Genel skor 84/100 olarak hesaplanmış olup; bu değer Güçlü / Kontrollü Onaya Uygun aralığındadır. Önerilen aksiyon kontrollü onay verilmesidir."
+				],
+				"metric": [
+					{ "label": "Genel Skor", "value": "84/100" },
+					{ "label": "Sınıflandırma", "value": "Güçlü / Kontrollü" },
+					{ "label": "Risk Seviyesi", "value": "Düşük-Orta" },
+					{ "label": "Önerilen Aksiyon", "value": "Kontrollü Onay" }
+				]
+			},
+			{
+				"id": "financial",
+				"title": "Temel Finansal Bulgular",
+				"paragraphs": [
+					"Aylık ortalama net gelir 145.000 ₺, ek gelir 28.000 ₺, kira gideri 32.000 ₺ olarak tespit edilmiştir. Pozitif nakit dengesi son 6 ayda %18 oranında korunmuştur."
+				],
+				"bullets": [
+					"Aylık net gelir: 145.000 ₺",
+					"Ek gelir: 28.000 ₺",
+					"Sabit gider (kira): 32.000 ₺",
+					"Ortalama hesap bakiyesi: 87.500 ₺"
+				]
+			},
+			{
+				"id": "behavioral",
+				"title": "Davranışsal İçgörüler",
+				"paragraphs": [
+					"Otomatik ödeme talimatlarının düzenli kullanımı ve kredi kartı düzenli ödeme oranının %92 seviyesinde olması, güçlü bir finansal disiplinin göstergesidir.",
+					"Son 6 ayda harcama kategorileri tutarlı seyretmiş, beklenmedik nakit çıkışı gözlemlenmemiştir."
+				],
+				"bullets": [
+					"Düzenli ödeme oranı: %92",
+					"Aktif otomatik ödeme talimatı: 6 adet",
+					"Beyan uyum skoru: %81"
+				]
+			},
+			{
+				"id": "risk",
+				"title": "Risk Faktörleri",
+				"paragraphs": [
+					"Risk sinyali seviyesi düşük-orta olarak ölçülmüştür. Mikro-bölge ve sektör verileri, kısa vadeli oynaklık riskini sınırlı tutmaktadır."
+				],
+				"table": {
+					"columns": ["Risk Faktörü", "Seviye", "Açıklama"],
+					"rows": [
+						["Likidite", "Düşük", "İstikrarlı nakit rezervi"],
+						["Sektör", "Orta", "E-ticaret oynaklığı izlenmeli"],
+						["Bölge", "Düşük", "Maslak / Sarıyer pozitif"],
+						["Davranış", "Düşük", "Tutarlı ödeme deseni"]
+					]
+				}
+			},
+			{
+				"id": "decision",
+				"title": "Karar Desteği ve Gerekçe",
+				"paragraphs": [
+					"Skor, davranışsal istikrar ve finansal disiplin birlikte değerlendirildiğinde, müşterinin kontrollü kredi limiti dahilinde kredilendirilmesi uygundur."
+				],
+				"metric": [
+					{ "label": "Önerilen Limit", "value": "350.000 ₺" },
+					{ "label": "Önerilen Vade", "value": "24 ay" },
+					{ "label": "Faiz Bandı", "value": "Standart" },
+					{ "label": "İzleme Sıklığı", "value": "3 ay" }
+				]
+			}
+		],
+		"meta": {
+			"reportNo": "FNS-2025-000482",
+			"type": "Davranışsal Finansal Analiz",
+			"pages": 14,
+			"fileSize": "1.8 MB",
+			"tags": ["Kontrollü Onay", "E-ticaret", "Maslak Ticari", "Düşük-Orta Risk"]
+		}
+	}
+]

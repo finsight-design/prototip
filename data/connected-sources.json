@@ -1,0 +1,30 @@
+[
+	{
+		"id": "src-bank",
+		"name": "Banka Hareketleri",
+		"icon": "bank",
+		"detail": "Son 12 ay · 325 işlem",
+		"status": "connected"
+	},
+	{
+		"id": "src-history",
+		"name": "Ödeme Geçmişi",
+		"icon": "history",
+		"detail": "Son 24 ay · 48 kayıt",
+		"status": "connected"
+	},
+	{
+		"id": "src-auto",
+		"name": "Otomatik Ödeme Talimatları",
+		"icon": "auto",
+		"detail": "6 talimat aktif",
+		"status": "connected"
+	},
+	{
+		"id": "src-geo",
+		"name": "Mikro-Bölge Verisi",
+		"icon": "geo",
+		"detail": "Maslak Mah. · Sarıyer · İstanbul",
+		"status": "connected"
+	}
+]
